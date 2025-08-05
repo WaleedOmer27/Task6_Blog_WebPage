@@ -1,0 +1,143 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to bottom, #bbd4d8, #f0f8ff);
+  color: #1b1b1b;
+  padding: 20px;
+}
+
+.nav-bar {
+  width: 100%;
+  z-index: 1000;
+}
+
+.nav-content {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+}
+
+.dark {
+  margin-top: 20px;
+  background-color: black;
+  border: none;
+  border-radius: 20px;
+  height: 40px;
+  padding: 0 20px;
+  color: white;
+  font-weight: bold;
+  transition: transform 0.3s, background-color 0.3s;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .nav-links {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .nav-content {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.hero img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
+
+.articles {
+    padding: 40px 20px;
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+}
+
+.art {
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease-out, box-shadow 0.3s ease-out;
+  text-align: center;
+  cursor: pointer;
+}
+
+.art:hover {
+   transform: translateY(-5px);
+   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+}
+
+.art > img {
+  width: 180px;
+  height: 180px;
+  margin-bottom: 15px;
+}
+
+.art h3 {
+  font-size: 1.2rem;
+}
+
+.art p {
+  font-size: 1rem;
+}
+
+.contact {
+  padding: 60px 20px;
+  text-align: center;
+}
+.contact h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+.contact-info {
+  margin-bottom: 30px;
+  font-size: 1rem;
+}
+.contact-info p {
+  margin: 10px 0;
+}
+.contact-info i {
+  margin-right: 8px;
+}
+.contact-info a {
+  text-decoration: none;
+}
+.contact-info a:hover {
+  color: #007bff;
+  text-decoration: underline;
+}
+
